@@ -17,5 +17,6 @@ Applying for internships and jobs means sending dozens of emails — and losing 
 ```text
 [ Manual Trigger ] ──► [ Gmail: Get Many ] ──► [ Code: JavaScript ] ──► [ Google Sheets: Append Row ]
                          (in:sent filter)        (Clean & Format)        (Dynamic Expressions)
+```
 ### Workflow Preview
 ![MailPulse-n8n Workflow](./Screenshot%202026-12-19%20180213.png.jpg)
